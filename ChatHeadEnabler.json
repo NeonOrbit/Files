@@ -1,0 +1,18 @@
+{
+    "ntotal": 210279,
+    "stotal": "210.28K",
+    "updated": "05-12-2026 05:30:18 AM",
+    "sources": {
+        "github": 125625,
+        "lsposd": 40079,
+        "xposed": 2075,
+        "extsrc": 42500
+    },
+    "datestmp": 1796448619171,
+    "laststep": {
+        "ntotal": 48,
+        "github": 24,
+        "lsposd": 24,
+        "xposed": 0
+    }
+}
